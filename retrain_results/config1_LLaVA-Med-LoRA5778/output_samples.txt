@@ -1,0 +1,8 @@
+Evaluation output summary for config1_LLaVA-Med-LoRA5778
+Total samples: 1656
+Outputs with parseable "Grade N": 1656 (100.0%)
+
+Predicted distribution: {0: 1656}
+Sample outputs (model collapses to Grade 0):
+  true=1 | : The most likely Kellgren-Lawrence grade of this knee X-ray image is Grade 0: No osteoarthritis, No radiographic featur
+  true=1 | : The most likely Kellgren-Lawrence grade of this knee X-ray image is Grade 0: No osteoarthritis, No radiographic featur

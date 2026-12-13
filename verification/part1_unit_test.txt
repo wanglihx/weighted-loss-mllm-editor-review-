@@ -1,0 +1,12 @@
+Part 1 — Pure-tensor unit test of `expand_labels_for_image_tokens`
+(no model, no GPU; synthetic batch of one KL-1 and one KL-4 sample)
+
+  [PASS] expanded shape is [B, T] = [2, 585] (got (2, 585))
+  [PASS] all patch positions are IGNORE_INDEX in both rows
+  [PASS] row 0 restores the KL-1 answer at [580, 585) after the shift
+  [PASS] row 1 restores the KL-4 answer at [580, 585) after the shift
+  [PASS] row 0 and row 1 keep their own labels (no cross-row mixing)
+  [PASS] both rows have supervised tokens (row0=5, row1=5)
+  [PASS] instruction span [576, 580) remains IGNORE_INDEX in both rows
+  [PASS] no stray labels beyond the answer span
+Part 1 result: ALL PASS

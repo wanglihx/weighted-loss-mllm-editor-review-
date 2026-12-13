@@ -1,0 +1,9 @@
+Evaluation output summary for config3_LLaVA-Med-CLIPOA-MLP5778-LoRA5778
+Total samples: 1656
+Outputs with parseable "Grade N": 1055 (63.7%)
+
+Sample outputs (truncated prefix, parseable or not):
+Predicted distribution: {0: 528, 1: 404, 2: 68, 3: 8, 4: 47}
+  true=0 | [unparseable] a radiographic features of joint space and possible osteophyt of bone ends.
+  true=0 | [unparseable] a radiographic features of joint space and possible osteophyt of bone ends.
+  true=4 | [correct KL4] a radiographic features of the knee X-ray image is Grade 4: Severe osteoarthritis, Large osteophytes, marked narrowing of joint space, severe sclerosi

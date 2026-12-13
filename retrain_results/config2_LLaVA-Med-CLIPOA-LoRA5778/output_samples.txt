@@ -1,0 +1,8 @@
+Evaluation output summary for config2_LLaVA-Med-CLIPOA-LoRA5778
+Total samples: 1656
+Outputs with parseable "Grade N": 0 (0.0%)
+
+Sample outputs (garbled generation):
+  true=0 | - likelyell--- likely- likely likely likely---- likely---- likely likely likely- likely likely likely likely likely-- likely- likely likely likely----
+  true=0 | most most most most The K Kellell K Kell K K Kellell most most most most mostell likely likely likely likely likely likely likely likely likely likely
+  true=0 | mostgrengren-grengrenellgrengrenellellellell likely likelyellellellgrengrenellellellell-ellellellell-ell-ell-----rencerence----awawrayrayrayray: is: D

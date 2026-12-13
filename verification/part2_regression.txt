@@ -1,0 +1,25 @@
+Part 2 — Model-level regression check requested by the editor
+("confirm that it reproduces the standard model loss when all class weights equal 1")
+
+Model: LLaVA-Med (LLaVA-Med v1.5, Mistral-7B-Instruct-v0.2 backbone),
+loaded in fp32 on one A800 GPU.
+Batch: one real KL-1 image (1/9434520L.png) and one real KL-4 image
+(4/9057150L.png) from the 5778-image training set.
+
+  Loading model from /root/autodl-fs/001-LLaVA-Med ...
+  KL-1 sample: 1/9434520L.png
+  KL-4 sample: 4/9057150L.png
+  Model built-in loss (reference): 0.14919733
+  Manual recomputation (w=1):     0.14919733
+  Relative error: 0.000e+00 (tolerance 1e-05)
+  Corrected trainer loss (w=1):   0.14919733
+  Relative error: 0.000e+00 (tolerance 1e-05)
+  Corrected trainer loss (w=paper): 0.15491377
+Part 2 result: ALL PASS
+
+Interpretation: with all class weights set to 1, the corrected trainer
+reproduces the model's built-in loss exactly (relative error 0.000e+00),
+and the per-sample class weights demonstrably change the loss when the
+paper's weight table is applied. The corrected implementation therefore
+degrades to standard training when no weighting is applied, as required
+by the editor.
