@@ -50,7 +50,11 @@ The previous (buggy) trainer is archived as
 
 ## 4. Verification
 
-`code/verify_loss.py` provides two checks, run in the LLaVA environment:
+`code/verify_loss.py` provides two checks. It must be run in the same
+conda environment used for all LLaVA-OA trainings, i.e.
+`conda activate llava`, with `PYTHONPATH` pointing to the LLaVA
+checkout whose `llava/train/llava_trainer.py` has been replaced by the
+corrected trainer:
 
 - **Part 1** (unit test, no model/GPU): the label expansion restores the
   KL-1 and KL-4 answers into their own rows after the 575-token shift,
@@ -82,6 +86,11 @@ withdrawn from the manuscript (see the response letter, Comment 1).
 
 ## 6. Reproduction notes
 
+- **Environment**: identical to the environment used for all LLaVA-OA
+  trainings — the conda environment `llava` (`conda activate llava`);
+  the trainer, the training script, and the verification script are all
+  run in the LLaVA environment (`PYTHONPATH` pointing to the LLaVA
+  checkout).
 - The trainer is a drop-in replacement for `llava/train/llava_trainer.py`
   in a LLaVA (haotian-liu/LLaVA) checkout; `train_weighted.py` is a patched
   `train.py` supplying `class_labels`.
